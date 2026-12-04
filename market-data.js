@@ -3,9 +3,9 @@
 
 const INSTRUMENTS = {
   crypto: [
-    { sym: 'BTC',   name: 'Bitcoin',     price: 63300.30, vol: 0.0015 },
-    { sym: 'ETH',   name: 'Ethereum',    price: 1802.75,  vol: 0.0018 },
-    { sym: 'SOL',   name: 'Solana',      price: 69.39,   vol: 0.0030 },
+    { sym: 'BTC',   name: 'Bitcoin',     price: 50758.30, vol: 0.0015 },
+    { sym: 'ETH',   name: 'Ethereum',    price: 1552.75,  vol: 0.0018 },
+    { sym: 'SOL',   name: 'Solana',      price: 64.39,   vol: 0.0030 },
     { sym: 'DOGE',  name: 'Dogecoin',    price: 2.3065,   vol: 0.0045 },
     { sym: 'XRP',   name:'Ripple',      price: 115.965,     vol: 0.0028 },
     { sym: 'ADA',   name: 'Cardano',     price: 10.04,     vol: 0.0032 },
@@ -13,7 +13,7 @@ const INSTRUMENTS = {
     { sym: 'LINK',  name: 'Chainlink',   price: 7.94,    vol: 0.0028 },
   ],
   stocks: [
-    { sym: 'TSLA',  name: 'Tesla Inc.',           price: 400.18, vol: 0.0020 },
+    { sym: 'TSLA',  name: 'Tesla Inc.',           price: 409.18, vol: 0.0020 },
     { sym: 'SPACEX',name: 'SpaceX (Private)',     price: 190.42, vol: 0.0018 },
     { sym: 'RKLB',  name: 'Rocket Lab',           price: 107.42,  vol: 0.0020 },
     { sym: 'ASTS',  name: 'AST SpaceMobile',      price: 80.10,  vol: 0.0025 },
